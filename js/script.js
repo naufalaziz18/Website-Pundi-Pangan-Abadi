@@ -174,3 +174,32 @@ topBtn.onclick=()=>{
     });
 
 }
+
+// ===============================
+// MOBILE MENU
+// ===============================
+
+const menuToggle = document.getElementById("menu-toggle");
+const navbar = document.getElementById("navbar");
+
+if (menuToggle && navbar) {
+
+    menuToggle.addEventListener("click", () => {
+
+        menuToggle.classList.toggle("active");
+        navbar.classList.toggle("active");
+
+    });
+
+    document.querySelectorAll("#navbar a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navbar.classList.remove("active");
+            menuToggle.classList.remove("active");
+
+        });
+
+    });
+
+}
